@@ -1,0 +1,8 @@
+com\example\sqlchallenge\dto\WebhookResponse.class
+com\example\sqlchallenge\SqlChallengeApplication.class
+com\example\sqlchallenge\dto\ParticipationRequest.class
+com\example\sqlchallenge\service\ChallengeService.class
+com\example\sqlchallenge\service\WebhookResponse.class
+com\example\sqlchallenge\dto\SolutionRequest.class
+com\example\sqlchallenge\service\ParticipationRequest.class
+com\example\sqlchallenge\service\SolutionRequest.class
